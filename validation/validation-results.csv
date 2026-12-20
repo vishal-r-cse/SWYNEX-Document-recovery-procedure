@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal backup and recovery,Backup and recovered file checksums match,Checksums match,PASS,Normal recovery checksum verified
+T02,Missing baseline file,Baseline restored from recovered file,Baseline restored,PASS,Baseline existence and size checked
+T03,Corrupted backup file,Corrupted backup rejected by checksum,Corruption detected,PASS,SHA-256 mismatch detected
